@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: khaoulaelomari/certichain-web:<identifiant-du-commit>   # image publiée sur Docker Hub par le pipeline (partie 7)
+          image: khaoulaelomari/certichain-web:f838de9a33ccd865970ee0844a6e0fe4fab00f18   # image publiée sur Docker Hub par le pipeline (partie 7)
           imagePullPolicy: IfNotPresent  # la télécharger depuis Docker Hub seulement si le cluster ne l'a pas déjà
           ports:
             - containerPort: 5000
